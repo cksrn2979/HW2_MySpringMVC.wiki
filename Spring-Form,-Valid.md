@@ -1,7 +1,3 @@
-# Spring Form, Hibernate Validator
-
-
-
  	<form:form class="mainform" method="get"
 		action="${pageContext.request.contextPath}/doCreatePreferSubject"
 		modelAttribute="preferSubject">
@@ -27,30 +23,32 @@
 	}
 
 
-submit을 통해 수강 신청이 요청 된다면 각 값은 객체로 매칭되어 메소드 인자로 전달 됩니다.<br>
+submit을 통해 수강 신청이 요청 된다면 각 값은 매칭되어 객체로써 메소드 인자로 전달 됩니다.<br>
 이때 hibernate-validator 입력한 값이 맞지 아닌지 유효성 검사를 합니다.<br>
-@Valid Anotation을 통하여, 유효성 검사를 명시하여 줍니다.<br>
+@Valid annotation을 통하여, 유효성 검사를 명시하여 줍니다.<br>
 
-public class PreferSubject {
-	@NotEmpty(message = "put data!")
-	@Pattern(regexp = "^[a-zA-z]{3}[0-9]{4}$", message = "Invalid data pattern, Fit pattern 'AAA0000'")
-	private String subjectcode;
 
-	@NotEmpty(message = "put data!")
-	private String subjectname;
-
-	@NotEmpty(message = "put data!")
-	@Size(min = 2, max = 2, message = "incorrect data size, Fit size 2!")
-	private String division;
-
+	public class PreferSubject {
+		@NotEmpty(message = "put data!")
+		@Pattern(regexp = "^[a-zA-z]{3}[0-9]{4}$", message = "Invalid data pattern, Fit pattern 'AAA0000'")
+		private String subjectcode;
 	
-	@NotNull(message = "put data!")
-	@Min(value=0, message="more than 0")
-	@Max(value=3, message="less than 4")
-	private Integer credit;
+		@NotEmpty(message = "put data!")
+		private String subjectname;
+	
+		@NotEmpty(message = "put data!")
+		@Size(min = 2, max = 2, message = "incorrect data size, Fit size 2!")
+		private String division;
+	
+		
+		@NotNull(message = "put data!")
+		@Min(value=0, message="more than 0")
+		@Max(value=3, message="less than 4")
+		private Integer credit;
 
-객체인 PreferSubject 에는 변수에 Anotation이 달려 있으며, 유효성을 확인 합니다.<br>
-예를들어 비워있지는 않는지, 사이즈는 몇인지, 정해진 형식이 맞는지를 확인합니다.<br>
+
+객체인 PreferSubject 에는 변수에 annotation이 달려 있으며, 유효성을 확인 합니다.<br>
+예를 들어 비워있지는 않는지, 사이즈는 몇인지, 정해진 형식이 맞는지를 확인합니다.<br>
 
 	@RequestMapping(value = "/doCreatePreferSubject")
 	public String addPreferSubejct(Model model, @Valid PreferSubject preferSubject, BindingResult result) {
@@ -63,5 +61,7 @@ public class PreferSubject {
 
 유효성 검사가 완료된다면, BindingResult 객체로 결과가 전달됩니다.<br>
 만약 Error가 발생 하였다면, 에러를 명시하여주고 같은 페이지를 다시 보여줄 것입니다.<br>
+이 때 model 에는 자동으로 preferSubject가 추가됩니다.<br>
+spring form을 이용하여, preferSubject의 변수들이 매칭되어, 입력란의 내용을 잃지 않고 유지 할 수 있습니다.<br>
 그렇지 않다면 성공적으로 요청이 완료되었음을 보여 줄 것입니다.<br>
 
