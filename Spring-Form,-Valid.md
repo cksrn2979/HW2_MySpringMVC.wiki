@@ -66,7 +66,7 @@ jsp파일 상단에 다음과 같이 선언해줍니다.
 유효성 검사가 완료된다면, BindingResult 객체로 결과가 전달됩니다.<br>
 만약 Error가 발생 하였다면, 에러를 명시하여주고 같은 페이지를 다시 보여줄 것입니다.<br>
 이 때 model 에는 자동으로 preferSubject가 추가됩니다.<br>
-spring form을 이용하여, preferSubject의 변수들이 입력 form에 매칭되어,<br>
-입력란의 내용을 잃지 않고 유지 할 수 있습니다.<br>
+앞서 말했듯이, spring form을 이용하여, preferSubject의 변수들이 각 입력 form에 매칭되어,<br>
+입력란에 입력되며, 이로 인하여 내용을 잃지 않고 유지 할 수 있습니다.<br>
 그렇지 않다면 성공적으로 요청이 완료되었음을 보여 줄 것입니다.<br>
 
