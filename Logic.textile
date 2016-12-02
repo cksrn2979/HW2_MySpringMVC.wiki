@@ -4,7 +4,7 @@
 -> DisptcherServlet,
 -> HandlerMapping, 해당 Url에 Mapping되는 Controller 확인
 -> SubjectContoller.java, showSubjectsOfSemester() 호출
--> SsubjectService, getSubjectsBySemseter() 호출
+-> SubjectService, getSubjectsBySemseter() 호출
 -> SubjectDAO, getSubjectsBySemseter() 호출
 -> SubjectDAO, mysql 접근, csemall subjects 결과값 return
 -> showSubjectsOfSemester(), model에 bean 저장
