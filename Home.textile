@@ -1,8 +1,8 @@
 Welcome to the MySpringMVC wiki!
 
-*springMVC를 이용한 이수과목 조회, 사전 수강 신청
+#springMVC를 이용한 이수과목 조회, 사전 수강 신청
 
-*Dependency Library 
+#Dependency Library 
 [Database]
 mysql-connector-java
 commons-dbcp
