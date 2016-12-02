@@ -1,4 +1,4 @@
-
+!https://github.com/cksrn2979/MySpringMVC/blob/master/wiki/logic.png!
 1.학기별 이수 학점 조회
 -> request /showSubjectsOfSemester
 -> DisptcherServlet,
