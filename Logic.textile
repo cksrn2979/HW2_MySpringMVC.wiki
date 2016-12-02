@@ -6,11 +6,10 @@
 -> SubjectContoller.java, showSubjectsOfSemester() 호출
 -> SsubjectService, getSubjectsBySemseter() 호출
 -> SubjectDAO, getSubjectsBySemseter() 호출
--> SubjectDAO, DataBase 접근, 결과값 return
+-> SubjectDAO, mysql 접근, csemall subjects 결과값 return
 -> showSubjectsOfSemester(), model에 bean 저장
 -> showSubjectsOfSemester(), return showSubjectsOfSemester;
 -> ViewResolver, showSubjectsOfSemester에 매칭되는 view return;
- 
 
 2.구분별 이수 학점 조회
 
