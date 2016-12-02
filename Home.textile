@@ -11,4 +11,4 @@ spring-jdbc
 hibernate-validator
 
 <a href="https://github.com/cksrn2979/MySpringMVC/wiki/Logic"> 1. Logic</a><br>
-<a href="https://github.com/cksrn2979/MySpringMVC/wiki/Logic"> 2. Spring form, Valid</a><br>
+<a href="https://github.com/cksrn2979/MySpringMVC/wiki/Spring-Form,-Valid"> 2. Spring form, Valid</a><br>
