@@ -1,6 +1,6 @@
 	<%@ taglib uri="http://www.springframework.org/tags/form" prefix="form"%>
-스프링 폼 태그는 webmvc.jar 파일안에 있는 spring-form.tld를 필요로 합니다.
-jsp파일 상단에 다음과 같이 선언해줍니다.
+스프링 폼 태그는 webmvc.jar 파일안에 있는 spring-form.tld를 필요로 합니다.<br>
+jsp파일 상단에 다음과 같이 선언합니다.<br>
 
  	<form:form class="mainform" method="get"
 		action="${pageContext.request.contextPath}/doCreatePreferSubject"
