@@ -1,3 +1,7 @@
+	<%@ taglib uri="http://www.springframework.org/tags/form" prefix="form"%>
+스프링 폼 태그는 webmvc.jar 파일안에 있는 spring-form.tld를 필요로 합니다.
+jsp파일 상단에 다음과 같이 선언해줍니다.
+
  	<form:form class="mainform" method="get"
 		action="${pageContext.request.contextPath}/doCreatePreferSubject"
 		modelAttribute="preferSubject">
@@ -9,8 +13,8 @@
 			<tr>
 			
  선호 교과목 사전 수강 신청을 할 수 있는 createPreferSubject.jsp 의 일부입니다.<br>
- form에 입력 후, request를 요청하면 DB에 새로운 선호 교과목이 수강 신청이 되며 DB에 추가됩니다.<br>
- form에 입력란에는, modelAttibute 객체의 매칭된 변수값이 그대로 입력 됩니다.<br>
+ 입력form에 입력 후, request를 요청하면 DB에 새로운 선호 교과목이 수강 신청이 되며 DB에 추가됩니다.<br>
+ 입력form에 입력란에는, modelAttibute 객체의 매칭된 변수값이 그대로 입력 됩니다.<br>
  매칭은 path 를 통해 이루어집니다. path에는 각 객체의 변수명을 명시해 줍니다.<br>
 
 	@RequestMapping(value = "/doCreatePreferSubject")
