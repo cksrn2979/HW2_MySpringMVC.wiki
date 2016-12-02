@@ -1,0 +1,20 @@
+
+1.학기별 이수 학점 조회
+-> request /showSubjectsOfSemester
+-> DisptcherServlet,
+-> HandlerMapping, 해당 Url에 Mapping되는 Controller 확인
+-> SubjectContoller.java, showSubjectsOfSemester() 호출
+-> SsubjectService, getSubjectsBySemseter() 호출
+-> SubjectDAO, getSubjectsBySemseter() 호출
+-> SubjectDAO, DataBase 접근, 결과값 return
+-> showSubjectsOfSemester(), model에 bean 저장
+-> showSubjectsOfSemester(), return showSubjectsOfSemester;
+-> ViewResolver, showSubjectsOfSemester에 매칭되는 view return;
+ 
+
+2.구분별 이수 학점 조회
+
+3.선호 과목 사전 수강 신청
+
+
+4.선호 과목 사전 수간 신청 조회
