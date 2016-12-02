@@ -7,6 +7,5 @@ Welcome to the MySpringMVC wiki!
 mysql-connector-java
 commons-dbcp
 spring-jdbc
-
 [Valid]
 hibernate-validator
