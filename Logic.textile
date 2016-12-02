@@ -1,15 +1,17 @@
 !https://github.com/cksrn2979/MySpringMVC/blob/master/wiki/logic.png!
 1.학기별 이수 학점 조회
--> request /showSubjectsOfSemester
--> DisptcherServlet,
--> HandlerMapping, 해당 Url에 Mapping되는 Controller 확인
--> SubjectContoller.java, showSubjectsOfSemester() 호출
--> SubjectService, getSubjectsBySemseter() 호출
--> SubjectDAO, getSubjectsBySemseter() 호출
--> SubjectDAO, mysql 접근, csemall subjects 결과값 return
--> showSubjectsOfSemester(), model에 bean 저장
--> showSubjectsOfSemester(), return showSubjectsOfSemester;
--> ViewResolver, showSubjectsOfSemester에 매칭되는 view return;
+①request /showSubjectsOfSemester
+① DisptcherServlet,
+② HandlerMapping, 해당 Url에 Mapping되는 Controller 확인
+③ SubjectContoller.java, showSubjectsOfSemester() 호출
+④ SubjectService, getSubjectsBySemseter() 호출
+⑤ SubjectDAO, getSubjectsBySemseter() 호출
+⑥ SubjectDAO, mysql 접근, csemall subjects 결과값 return
+⑦ showSubjectsOfSemester(), model에 bean 저장
+⑨ showSubjectsOfSemester(), return showSubjectsOfSemester;
+⑩ ViewResolver, showSubjectsOfSemester에 매칭되는 view return;
+
+②③④⑤⑥⑦⑧⑨⑩⑪⑫
 
 2.구분별 이수 학점 조회
 
