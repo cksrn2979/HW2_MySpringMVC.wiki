@@ -1,14 +1,24 @@
 !https://github.com/cksrn2979/MySpringMVC/blob/master/wiki/logic.png!
 
-*EX. 학기별 이수 학점 조회
+#EX. 학기별 이수 학점 조회
+
 ①  request /showCreditsOfSemester
+
 ②  HandlerMapping, 해당 Url에 Mapping되는 Controller 확인
+
 ③  SubjectContoller.java, showCreditsOfSemester() 호출
+
 ④  SubjectService, getCreditsBySemetser() 호출
+
 ⑤  SubjectDAO, getCreditsBySemetser() 호출
+
 ⑥  SubjectDAO, mysql 접근, csemall subjects 결과값 return
+
 ⑧  SubjectContoller.java, model에 bean 저장, return "showCreditsOfSemester";
+
 ⑨  ViewResolver, "showCreditsOfSemester"에 매칭되는 view return;
+
 ⑩  해당 view에 bean 전달
+
 ⑪  사용자에게 response
 
